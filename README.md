@@ -1,6 +1,6 @@
-# Maimas
+# maimas
 
-**Maimas** (pronounced *"MY-mas"*) — **M**obile **AI** **M**edia & **A**rt **S**tudio.
+**maimas** (pronounced *"MY-mas"*) — **M**obile **AI** **M**edia & **A**rt **S**tudio.
 
 A local-first media & art studio for Windows: manage your art library, organize it your way, browse the art networks, and create — all on your own machine, with no servers between you and your work.
 
@@ -42,13 +42,13 @@ Requirements: Windows 10 or later (x64). No installer needed — unzip and run.
 
 ## Privacy
 
-Maimas has **no servers, no accounts, no telemetry, and no analytics.** Your media and app data never leave your machine unless you explicitly use a provider feature (CivitAI, Pinterest, or ArtStation) — and those connections go directly from your machine to that provider.
+maimas has **no servers, no accounts, no telemetry, and no analytics.** Your media and app data never leave your machine unless you explicitly use a provider feature (CivitAI, Pinterest, or ArtStation) — and those connections go directly from your machine to that provider.
 
 See [PRIVACY_POLICY.md](PRIVACY_POLICY.md) for the full details.
 
 ## Status
 
-Maimas is in active development. The current release is an early-access build: core Library, Collections, Boards, Vault, provider sync, and Canvas are working, and the app is under daily development. Expect rough edges; please report them.
+maimas is in active development. The current release is an early-access build: core Library, Collections, Boards, Vault, provider sync, and Canvas are working, and the app is under daily development. Expect rough edges; please report them.
 
 ## License
 
