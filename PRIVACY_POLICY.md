@@ -1,12 +1,12 @@
-# Maimas Privacy Policy
+# maimas Privacy Policy
 
 **Effective date:** December 28, 2026
-**Application:** Maimas ("Maimas" — Mobile AI Media & Art Studio), Windows desktop application
+**Application:** maimas ("maimas" — Mobile AI Media & Art Studio), Windows desktop application
 **Publisher:** dpow-art
 
 ## The short version
 
-Maimas is a **local-first** application. It has **no servers of its own, no user accounts, no telemetry, no analytics, and no advertising.** Your media, your library, and everything you create stay on your machine. When Maimas talks to the internet, it is because *you* asked it to, and that conversation happens directly between your machine and the provider you chose.
+maimas is a **local-first** application. It has **no servers of its own, no user accounts, no telemetry, no analytics, and no advertising.** Your media, your library, and everything you create stay on your machine. When maimas talks to the internet, it is because *you* asked it to, and that conversation happens directly between your machine and the provider you chose.
 
 ## What Maimas stores, and where
 
@@ -27,7 +27,7 @@ Maimas **references your media in place** — importing does not copy or move yo
 
 ## Network connections (all user-initiated)
 
-Maimas makes outbound network requests **only** when you actively use one of these features:
+maimas makes outbound network requests **only** when you actively use one of these features:
 
 | Feature | What connects | Data sent |
 |---|---|---|
@@ -35,7 +35,7 @@ Maimas makes outbound network requests **only** when you actively use one of the
 | Pinterest boards | Your machine → `api.pinterest.com` | Your OAuth token (local), board/pin read requests |
 | ArtStation browse/search | Your machine → `artstation.com` public data | Search queries you trigger |
 
-Maimas sends **no** usage statistics, device identifiers, crash reports, or behavioral data — to us or to anyone else. We operate no backend services.
+maimas sends **no** usage statistics, device identifiers, crash reports, or behavioral data — to us or to anyone else. We operate no backend services.
 
 ## What we never do
 
@@ -52,7 +52,7 @@ Maimas sends **no** usage statistics, device identifiers, crash reports, or beha
 
 ## Children's privacy
 
-Maimas is a general-purpose creative tool and is not directed at children under 13. It collects no personal data regardless of the user's age.
+maimas is a general-purpose creative tool and is not directed at children under 13. It collects no personal data regardless of the user's age.
 
 ## Changes to this policy
 
@@ -60,4 +60,4 @@ If this policy changes, the updated version will be included with future release
 
 ## Contact
 
-Questions or concerns: open an issue at [https://github.com/dpow-art/Maimas](https://github.com/dpow-art/Maimas).
+Questions or concerns: open an issue at [https://github.com/dpow-art/maimas](https://github.com/dpow-art/maimas).
